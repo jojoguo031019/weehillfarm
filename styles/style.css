@@ -1,0 +1,198 @@
+/* ===== basic ===== */
+ 
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+    background: #f5f5f3;
+    }
+
+/* ===== Header ===== */
+    header {
+    background: #B5553B;
+    height: 60px;
+    width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+    }
+
+/* ===== Logo ===== */
+    .logo {
+    float: left;
+    }
+
+    .logo img {
+    height: 60px;
+    }
+
+/* ===== nav ===== */
+    nav {
+    float: right;
+    margin-top: 20px;          
+    }
+
+    nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    }
+
+    nav li {
+    float: left;             
+    margin-right: 40px;
+    }
+
+/* ===== Banner ===== */
+    .banner{               
+    height: 460px;
+    width: 1120px;
+    margin: auto;        
+    }
+
+    .banner img {
+    width: 100%;                 
+    height: 460px;
+    object-fit: cover;         
+    }
+
+
+/* ===== Phase ===== */
+    .phase{
+    width: 1100px;      
+    margin:auto;        
+    padding: 20px;          
+    }
+    .phase h2 {
+    font-size: 32px;
+    }
+
+    .phase p {
+    font-size: 18px;
+    line-height: 1.6;      
+    }
+    .phase li {
+    font-size: 18px;
+    line-height: 1.6;
+    padding: 14px;   
+    }
+
+/* ===== Gallery ===== */
+    .gallery {
+    width: 1100px;          
+    margin: auto;          
+    }
+
+    .gallery img {
+    width: 350px;            
+    height: 300px;           
+    object-fit: cover;       
+    padding: 6px;             
+    }
+
+/* ===== Footer ===== */
+    footer {
+    background: #B5553B;
+    padding: 10px;
+    height: 60px;
+    width: 1100px;
+    text-align: center;
+    margin: 0 auto;
+    }
+
+    .social {
+    float: right;           
+    }
+
+    .social img {
+    width: 40px;
+    height: 40px;
+    }
+
+ /* ===== Activity===== */
+    .activity{
+    width: 1100px;
+    margin: auto;          
+    }
+
+    .item {
+    height: 300px;;       
+    padding-top: 50px;
+    padding-bottom: 50px;
+    }
+
+    .item h3 {
+    font-size: 28px;
+    }
+
+    .item li {
+    font-size: 18px;
+    line-height: 1.6;
+    }
+
+    .item p{
+    font-size: 18px;
+    line-height: 1.6;
+    }
+
+    .item img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    }
+
+    .left {
+    float: left;            
+    padding-right: 30px;     
+    }
+
+    .right {
+    float: right;           
+    padding-left: 30px;
+    }
+
+/* ===== products ===== */
+    .products {
+    max-width: 1100px;
+    margin: 40px auto 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px 30px;
+    }
+
+    .product-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    }
+
+    .product-name {
+    line-height: 1.6;
+    }
+
+    .price {
+    font-weight: bold;
+    }
+
+/* ===== Product detail page ===== */
+    .back-btn {
+        font-weight: bold;
+        font-size: 1.4rem;
+    }
+
+    .product-photos {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 40px;
+    }
+
+    .product-photos img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        display: block;
+    }
+
+    .details-list li {
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+    }
